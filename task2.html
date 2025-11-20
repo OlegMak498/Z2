@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+            
+<header class="header" >
+        <a href="#bl2">О проекте</a>
+        <a href="#bl3">Технологии</a>
+        <a href="#bl4">Галерея</a>
+        <a href="#bl5">Планирование строительства</a>
+        <a href="#footer">Контакты</a>
+</header>
+<main>
+      <section class="block2" id="bl2">
+        <h2>О проекте</h2>  
+            <p> Мы рады приветствовать Вас на сайте нашей компании "Деревянные дома"!</p>
+            <P>Наша компания занимается изготовлением и строительством деревянных домов по всей России!</P>
+            <p>Мы применяем только качественный северный лес Вологодской и Архангельской области. Собственный транспорт доставит срубы в любую точку России.</p>
+            <p>Все проекты создаются с учетом Ваших пожеланий. Даём гарантию на все выполненные работы.</p>
+      </section>
+      <section class="block3" id="bl3">
+           <h2>Популярные технологии строительства</h2>
+           <h3>Топ технологий строительства деревянных домов:</h3>
+           <ol>
+                  <li>Дома из оцилиндрованного бревна.</li>
+                  <li>Дома из профилированного бруса.</li>
+                  <li>Дома ручной рубки.</li>
+                  <li>Каркасные дома.</li>
+            </ol>
+            <h3>Сравнение технологий:</h3>
+             <table>
+               <tr>
+                  <td>Вид технологии</td>
+                  <td>Срок усадки</td>
+                  <td>Срок изготовления</td>
+                  <td>Средняя стоимость</td>
+               </tr>
+               <tr>
+                  <td>Оцилиндрованное бревно</td>
+                  <td>12 месяцев</td>
+                  <td>40 дней</td>
+                  <td>2700000руб</tr>
+               </tr>
+               <tr>
+                  <td>Профилированный брус</td>
+                  <td>3 месяца</td>
+                  <td>60 дней</td>
+                  <td>2600000руб</td>
+               </tr>
+               <tr>
+                  <td>Ручная рубка</td>
+                  <td>6 месяцев</td>
+                  <td>120 дней</td>
+                  <td>29000000руб</td>
+               </tr>
+            
+             </table>
+</section>
+<section class="block4" id="bl4">
+      <h2>Галерея</h2> 
+      <h3>Дом из оцилиндрованного бревна.</h3>
+      <img src="ocilindrovka.jpg" class="photo">
+      <p>Обработка древесины выполняется на специальных центровочных станках</p>
+
+      <h3>Дом из рубленного бревна.</h3>
+      <img src="rubka.jpg" class="photo">
+      <p>Рубленное бревно – традиционный и самый популярный у наших славянских предков строительный материал</p>
+
+      <h3>Дом  из профилированного бруса.</h3>
+      <img src="profil.webp" class="photo" >
+      <p>Сухой профилированный брус — это современный высокотехнологичный строительный материал</p>
+
+      <h3>Каркасный дом.</h3>
+      <img src="karkas.webp" class="photo" >
+      <p>Силовой каркас из древесины или металла, заполненный утеплителем </p>
+        
+      <h3>Больше фотографий :</h3>
+      <ul>
+            <li> <a href="https://yandex.ru/images/search?lr=21&source=serp&text=фото%20домов%20из%20оцилиндрованного%20бревна">Фото домов из оцилиндрованного бревна.</a></li>
+            <li> <a href="https://yandex.ru/images/search?lr=21&p=1&source=serp&stype=image&text=фото%20домов%20из%20рубленного%20бревна">Фото домов из рубленного бревна.</a></li>
+            <li> <a href="https://yandex.ru/images/search?from=tabbar&text=фото%20домов%20из%20профилированного%20бруса%20jpg">Фото домов из профилированного бруса.</a></li>
+            <li> <a href="https://yandex.ru/images/search?from=tabbar&text=фото%20каркасных%20домов">Фото каркасных домов.</a></li>
+      </ul>
+</section>
+<section class="block5" id="bl5">
+      <h2>Планирование строительства</h2> 
+      
+      <form action="#" method="post">
+           <label for="user_name">Введите имя:</label><br> 
+           <input type="text" name="name" id="user_name" placeholder="Олег"> <br><br>
+           <label for="user_email">Введите почту:</label><br> 
+           <input type="text" name="name" id="user_name" placeholder="oleg498@mail.ru"> <br> <br>
+           <label for="user_tehnology">Выберите технологию:</label><br> 
+      <select name="tehnology" id="user_tehnology">
+            <option value="ocil">Оцилиндровка</option>
+            <option value="rub">Рубленое бревно</option>
+            <option value="prof">Профилированный брус</option>
+            <option value="kar">Каркасные</option> <br>
+      </select><br><br>
+            <label for="type_st">Планируемый тип строительства:</label><br> 
+            <input type="radio" name="type"  id="type_st" value="tep">"Теплый контур"<br> 
+            <input type="radio" name="type"  id="type_st" value="hol">"Холодный контур"<br> <br>
+            <label for="type_usl">Дополнительные услуги:</label><br>
+            <input type="checkbox" name="subcscribe" id="type_usl" value="yes">Доставка стенокомплекта дома <br>
+            <input type="checkbox" name="subcscribe" id="type_usl" value="yes">Установка стенокомплекта дома <br><br>
+            <label for="type_message">Ваши комментарии и пожелания:</label><br> 
+            <textarea name="message" rows="7" cols="60" id="type_message"placeholder="Ваше сообщение..."></textarea><br>
+            <button>Отправить заявку</button>
+            <button>Очистить форму</button>
+      </form>
+</section>
+</main>
+
+<footer class="footer" id="footer">
+      <h2>Контакты</h2> 
+      <h3> Свяжитесь с нами для получения дополнительной информации:</h3><br>
+      <ul>
+            <li>Телефон: <a href="tel">89517474567</a></li>
+            <li>Email: <a href="mail">info@woodhouse.ru</a></li>
+            <li>Адрес: г.Вологда, ул.Садовая, д.15.</li>
+      </ul><br><br>
+<section class="avtor" id="avtor">
+      <p>&copy;  Деревянные дома. Все права защищены.</p>
+</section>
+</footer>
+</body>
+</html>

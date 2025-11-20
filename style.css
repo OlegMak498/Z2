@@ -1,0 +1,72 @@
+body {
+    background-color: rgb(230, 193, 115);}
+.header {
+    background-color: rgb(160, 150, 96); 
+    width: 100%;
+    height: 30px;
+    padding: 10px 10px; }
+h2 {
+    color: lch(78.72% 108.85 136.08);}    
+.block2 {
+    background-color: rgb(160, 150, 96);
+    background-image: url(fon.jpg);
+    background-position: right center;
+    background-size: 400px ;
+    background-repeat: no-repeat;
+    color: black;
+    margin: 10px;
+    height: 200px;
+    padding: 5px 10px;}
+.block3 {
+    background-color: rgb(160, 150, 96);
+    color: black;
+    height: 350px;
+    margin: 10px;
+    padding: 5px 10px;  }
+.photo {
+    width: 400px;
+    margin: 10px;
+    border-radius: 20px;}
+.block4 {
+    background-color: rgb(160, 150, 96); 
+    color: black;
+    height: 1760px;
+    margin: 10px;
+    padding: 5px 10px; }
+.block5 {
+    background-color: rgb(160, 150, 96);
+    color: black;
+    height: 600px;
+    margin: 10px;
+    padding: 5px 10px; }
+button {
+    width: 90px;
+    height: 35px;
+    background-color: rgb(40, 194, 104);
+    color: black; }
+button:hover{
+    transition: 1s;
+    background-color: hwb(56 9% 9%);
+    border-radius: 10px;
+    width: 100px;
+    height: 40px;
+    cursor: pointer; }
+button:active{
+    background-color: aqua;
+    border-radius: 20px; }
+input {
+    border: 2px solid #3ac56f;
+    padding: 5px;
+    border-radius: 4px; }
+input:focus {
+    border-color:burlywood;
+    box-shadow: 20px 20px 5px rgb(37, 69, 129);}
+.footer {
+    background-color: rgb(160, 150, 96);
+    height:220px;
+    margin: 10px;
+    padding: 5px 10px; }
+.avtor {
+    height: 50px;
+    background-color: rgb(160 150, 96); 
+    padding: 10px 600px;}
